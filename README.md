@@ -88,9 +88,9 @@ within one transaction before confirming it.
 
 ## Repository contents
 
-- `StageVerse.pdf` - StageVerse implementation plan and milestone documentation
-- `StageVerseproject.docx` - Project implementation plan
-- `StageVerse Lightning App/StageVerse.pdf` - Lightning app implementation documentation
+- [StageVerse.pdf](./StageVerse.pdf) - StageVerse implementation plan and milestone documentation
+- [StageVerseproject.docx](./StageVerseproject.docx) - Project implementation plan
+- [StageVerse Lightning App/StageVerse.pdf](./StageVerse%20Lightning%20App/StageVerse.pdf) - Lightning app implementation documentation
 
 ## Salesforce setup
 
@@ -105,8 +105,8 @@ The implementation is intended for a Salesforce Developer Edition org.
 7. Create the reports and **StageVerse Executive Dashboard** in Lightning Experience.
 8. Add test users for Administrator, Event Organizer, and Customer roles.
 
-Exact setup steps and test scenarios are documented in the PDF and DOCX files in this
-repository.
+Exact setup steps and test scenarios are documented in the [PDF](./StageVerse.pdf) and
+[DOCX](./StageVerseproject.docx) files in this repository.
 
 ## Testing
 
